@@ -3054,7 +3054,7 @@
 					"BookId": "blue704.JojaCC_BulletinBoardBundleBook",
 					"ShopType": "CCBundle",
 					"DrawQuestionMark": false, 
-					"BundleSlots": 9,
+					"BundleSlots": 8,
                     "Price": {
 						"(O)CarrotSeeds": 3,
 						"(O)SummerSquashSeeds": 3,

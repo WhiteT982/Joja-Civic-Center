@@ -2960,7 +2960,7 @@
 					"BookId": "blue704.JojaCC_BulletinBoardBundleBook",
 					"ShopType": "CCBundle",
 					"DrawQuestionMark": false, 
-					"BundleSlots": 8,
+					"BundleSlots": 7,
                     "Price": {
 						"(O)Rafseazz.RSVCP_Matcha_Latte": 1,
 						"(O)Rafseazz.RSVCP_Autumn_Dew_Drop_Juice": 1,

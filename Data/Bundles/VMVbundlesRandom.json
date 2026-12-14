@@ -144,7 +144,6 @@
 						"(O)Cornucopia_Sage": 1,
 						"(O)Cornucopia_Aloe": 1,
 						"(O)Lumisteria.MtVapius_Candy_HoneyDrop": 1
-
 					},
 					"BundleReward": {
 						"(BC)264": 1
@@ -3627,7 +3626,7 @@
 					"BookId": "blue704.JojaCC_BoilerRoomBundleBook",
 					"ShopType": "CCBundle",
 					"DrawQuestionMark": false, 
-					"BundleSlots": 5,
+					"BundleSlots": 3,
                     "PriceSpawnFields": [
 			  {
 				//Random Chair
@@ -7954,7 +7953,7 @@
 					"BookId": "blue704.JojaCC_BoilerRoomBundleBook",
 					"ShopType": "CCBundle",
 					"DrawQuestionMark": false, 
-					"BundleSlots": 6,
+					"BundleSlots": 4,
                     "PriceSpawnFields": [
 			  {
 				//Random Chair
