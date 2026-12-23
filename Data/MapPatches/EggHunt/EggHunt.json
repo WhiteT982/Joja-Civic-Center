@@ -34,6 +34,7 @@
         "Year": "1"
                   },
             "Action": "EditMap",
+            "Update": "OnLocationChange",
             "Target": "Maps/JojaCC",
             "MapTiles": [
                 {
@@ -54,6 +55,7 @@
         "Year": "1"
                   },
             "Action": "EditMap",
+            "Update": "OnLocationChange",
             "Target": "Maps/JojaCC",
             "MapTiles": [
                 {
@@ -74,6 +76,7 @@
         "Year": "1"
                   },
             "Action": "EditMap",
+            "Update": "OnLocationChange",
             "Target": "Maps/JojaCC",
             "MapTiles": [
                 {
@@ -94,6 +97,7 @@
         "Year |contains=1": "false"
                   },
             "Action": "EditMap",
+            "Update": "OnLocationChange",
             "Target": "Maps/JojaCC",
             "MapTiles": [
                 {
@@ -114,6 +118,7 @@
         "Year |contains=1": "false"
                   },
             "Action": "EditMap",
+            "Update": "OnLocationChange",
             "Target": "Maps/JojaCC",
             "MapTiles": [
                 {
@@ -134,6 +139,7 @@
         "Year |contains=1": "false"
                   },
             "Action": "EditMap",
+            "Update": "OnLocationChange",
             "Target": "Maps/JojaCC",
             "MapTiles": [
                 {
@@ -450,6 +456,7 @@
         "Year": "1"
                   },
             "Action": "EditMap",
+            "Update": "OnLocationChange",
             "Target": "Maps/JojaCC",
             "MapTiles": [
                 {
@@ -470,6 +477,7 @@
         "Year": "1"
                   },
             "Action": "EditMap",
+            "Update": "OnLocationChange",
             "Target": "Maps/JojaCC",
             "MapTiles": [
                 {
@@ -490,6 +498,7 @@
         "Year": "1"
                   },
             "Action": "EditMap",
+            "Update": "OnLocationChange",
             "Target": "Maps/JojaCC",
             "MapTiles": [
                 {
@@ -510,6 +519,7 @@
         "Year |contains=1": "false"
                   },
             "Action": "EditMap",
+            "Update": "OnLocationChange",
             "Target": "Maps/JojaCC",
             "MapTiles": [
                 {
@@ -530,6 +540,7 @@
         "Year |contains=1": "false"
                   },
             "Action": "EditMap",
+            "Update": "OnLocationChange",
             "Target": "Maps/JojaCC",
             "MapTiles": [
                 {
@@ -550,6 +561,7 @@
         "Year |contains=1": "false"
                   },
             "Action": "EditMap",
+            "Update": "OnLocationChange",
             "Target": "Maps/JojaCC",
             "MapTiles": [
                 {
@@ -950,6 +962,7 @@
         "Year": "1"
                   },
             "Action": "EditMap",
+            "Update": "OnLocationChange",
             "Target": "Maps/JojaCC",
             "MapTiles": [
                 {
@@ -970,6 +983,7 @@
         "Year": "1"
                   },
             "Action": "EditMap",
+            "Update": "OnLocationChange",
             "Target": "Maps/JojaCC",
             "MapTiles": [
                 {
@@ -990,6 +1004,7 @@
         "Year": "1"
                   },
             "Action": "EditMap",
+            "Update": "OnLocationChange",
             "Target": "Maps/JojaCC",
             "MapTiles": [
                 {
@@ -1010,6 +1025,7 @@
         "Year |contains=1": "false"
                   },
             "Action": "EditMap",
+            "Update": "OnLocationChange",
             "Target": "Maps/JojaCC",
             "MapTiles": [
                 {
@@ -1030,6 +1046,7 @@
         "Year |contains=1": "false"
                   },
             "Action": "EditMap",
+            "Update": "OnLocationChange",
             "Target": "Maps/JojaCC",
             "MapTiles": [
                 {
@@ -1050,6 +1067,7 @@
         "Year |contains=1": "false"
                   },
             "Action": "EditMap",
+            "Update": "OnLocationChange",
             "Target": "Maps/JojaCC",
             "MapTiles": [
                 {
@@ -1387,6 +1405,7 @@
         "Year": "1"
                   },
             "Action": "EditMap",
+            "Update": "OnLocationChange",
             "Target": "Maps/JojaCC",
             "MapTiles": [
                 {
@@ -1407,6 +1426,7 @@
         "Year": "1"
                   },
             "Action": "EditMap",
+            "Update": "OnLocationChange",
             "Target": "Maps/JojaCC",
             "MapTiles": [
                 {
@@ -1427,6 +1447,7 @@
         "Year": "1"
                   },
             "Action": "EditMap",
+            "Update": "OnLocationChange",
             "Target": "Maps/JojaCC",
             "MapTiles": [
                 {
@@ -1447,6 +1468,7 @@
         "Year |contains=1": "false"
                   },
             "Action": "EditMap",
+            "Update": "OnLocationChange",
             "Target": "Maps/JojaCC",
             "MapTiles": [
                 {
@@ -1467,6 +1489,7 @@
         "Year |contains=1": "false"
                   },
             "Action": "EditMap",
+            "Update": "OnLocationChange",
             "Target": "Maps/JojaCC",
             "MapTiles": [
                 {
@@ -1487,6 +1510,7 @@
         "Year |contains=1": "false"
                   },
             "Action": "EditMap",
+            "Update": "OnLocationChange",
             "Target": "Maps/JojaCC",
             "MapTiles": [
                 {
