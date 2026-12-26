@@ -2,7 +2,7 @@
   "Format": "2.9.1",
   "ConfigSchema": {
     "Choose Your Bundle Base": {
-      "AllowValues": "Vanilla, SVE, RSV, East Scarp, VMV, SVE+RSV+ES, SVE+ES+VMV, SVE+RSV+ES+VMV",
+      "AllowValues": "Vanilla, SVE, RSV, East Scarp, VMV, SVE+RSV+ES, SVE+ES+VMV, SVE+RSV+VMV, SVE+RSV+ES+VMV",
       "Default": "Vanilla",
       "Section": "Bundle Base"
     },
@@ -434,6 +434,44 @@
       "FromFile": "Data/Bundles/SVE_ES_VMVbundlesMega.json",
       "When": {
         "Choose Your Bundle Base": "SVE+ES+VMV",
+        "Mega Bundles": "true"
+      }
+    },
+    //SVE RSV VMV Bundle Configs
+    {
+      "Action": "Include",
+      "FromFile": "Data/Bundles/SVE_RSV_VMVbundles.json",
+      "When": {
+        "Choose Your Bundle Base": "SVE+RSV+VMV",
+        "Remixed Bundles": "false",
+        "Random Bundles": "false",
+        "Mega Bundles": "false"
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "Data/Bundles/SVE_RSV_VMVbundlesRemixed.json",
+      "When": {
+        "Choose Your Bundle Base": "SVE+RSV+VMV",
+        "Remixed Bundles": "true",
+        "Random Bundles": "false",
+        "Mega Bundles": "false"
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "Data/Bundles/SVE_RSV_VMVbundlesRandom.json",
+      "When": {
+        "Choose Your Bundle Base": "SVE+RSV+VMV",
+        "Random Bundles": "true",
+        "Mega Bundles": "false"
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "Data/Bundles/SVE_RSV_VMVbundlesMega.json",
+      "When": {
+        "Choose Your Bundle Base": "SVE+RSV+VMV",
         "Mega Bundles": "true"
       }
     },
